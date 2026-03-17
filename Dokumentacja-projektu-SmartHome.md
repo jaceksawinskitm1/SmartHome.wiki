@@ -55,3 +55,4 @@ Po uruchomieniu, pokażą się dwa okna: `Symulacja (Admin Environment)` i `Smar
 >> Po przytrzymaniu klawisza Shift i przeciągnięciu od jednego urządzenia do drugiego, pokaże się panel tworzenia logiki (połączenia).<br>
 
 > **2. Przycisk 
+<img width="435" height="693" alt="image" src="https://github.com/user-attachments/assets/d5261007-ea4a-4181-8567-22de01f46570" />
