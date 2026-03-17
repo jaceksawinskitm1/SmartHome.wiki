@@ -1,14 +1,3 @@
-## Ogólny opis systemu: 
-
-Aplikacja jest zbudowana na zasadzie interfejsu graficznego, na którym Użytkownik może dowolnie rozmieścić Urządzenia, w celu intuicyjnego zarządzania.  
-Użytkownik jest w stanie uzyskać informacje na temat Urządzeń bezpośrednio z  Aplikacji, np. odczytać temperaturę z termometru. Ponad to Użytkownik może zarządzać każdym Urządzeniem z osobna – np. włączyć/wyłączyć żarówkę, zmienić  temperaturę ogrzewania, za pomocą Aplikacji. Dodatkowo możliwe jest też  połączenie konkretnych Urządzeń, za pomocą prostych logicznych warunków – np.  kamera wykrywająca ruch, która włącza żarówkę w pokoju lub ogrzewanie włączające  się jeżeli temperatura spadnie poniżej 20°C. 
-
-## Najważniejsze zadania: 
- 
-1. Intuicyjne zarządzanie Urządzeniami 
-2. Łatwy odczyt informacji z Urządzeń 
-3. Zarządzanie każdym Urządzeniem z osobna 
-4. Łączenie Urządzeń za pomocą warunków logicznych 
 
 ## Opis techniczny
 SmartHome jest prototypem systemu zarządzania urządzeniami smart, łączący warstwę frontendową, w postaci interfejsu użytkownika, z backendem, który symuluje rzeczywiste środowisko. System został zaprojektowany w sposób mający umożliwić jak najprostszą migracje na prawdziwe urządzenia, poprzez m.in. symulowanie sieci LAN po której urządzenia się komunikują, co umożliwia wykorzystanie różnych języków programowania przy tworzeniu nowego backendu lub frontendu.
@@ -49,10 +38,8 @@ Po uruchomieniu, pokażą się dwa okna: `Symulacja (Admin Environment)` i `Smar
 > ### Smart Home App
 > Docelowy UI użytkownika, może być wykorzystany w prawdziwym środowisku.
 > #### Elementy interfejsu
-> **1. Panel urządzeń.** Urządzenia dostępne w systemie będą się tutaj wyświetlać jako bloki, które można przeciągać i układać w dowolny sposób.<br>
+> **Panel urządzeń.** Urządzenia dostępne w systemie będą się tutaj wyświetlać jako bloki, które można przeciągać i układać w dowolny sposób.<br>
 
 >> Po podwójnym kliknięciu pojawi się okno konfiguracji.<br>
 >> Po przytrzymaniu klawisza Shift i przeciągnięciu od jednego urządzenia do drugiego, pokaże się panel tworzenia logiki (połączenia).<br>
-
-> **2. Przycisk 
-<img width="435" height="693" alt="image" src="https://github.com/user-attachments/assets/d5261007-ea4a-4181-8567-22de01f46570" />
+> <img width="435" height="693" alt="image" src="https://github.com/user-attachments/assets/d5261007-ea4a-4181-8567-22de01f46570" />
