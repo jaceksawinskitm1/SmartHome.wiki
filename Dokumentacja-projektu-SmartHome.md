@@ -1,5 +1,3 @@
-# Dokumentacja projektu SmartHome
-
 ## Ogólny opis systemu: 
 
 Aplikacja jest zbudowana na zasadzie interfejsu graficznego, na którym Użytkownik może dowolnie rozmieścić Urządzenia, w celu intuicyjnego zarządzania.  
