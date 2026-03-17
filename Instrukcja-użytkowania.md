@@ -1,5 +1,3 @@
-
-
 ## Instalacja / uruchamianie
 _Aplikacja wymaga zainstalowanej Javy (testowana wersja 23)_<br><br>
 Po pobraniu kodu źródłowego należy skompilować i uruchomić klasę główną (`src/SmartHomeLauncher.java`), albo za pomocą programu GNU Make (`make`), ręcznie za pomocą `javac` i `java` lub za pomocą innego środowiska np. IntelliJ.
