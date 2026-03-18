@@ -13,4 +13,7 @@ System używa autorskiego protokołu sieciowego, opartego o zapytania, składaj�
 
 Każde urządzenie deklaruje kody które wspiera. Kod może zostać oznaczony jako prywatny przez dodanie ```_``` na początku jego nazwy (np. ```_TEST```).
 
-Każde urządzenie automatycznie posiada kod ```ADVERT```, który po wywołaniu zwraca wszystkie dostępne kody danego urządzenia (które nie są prywatne).
+Każde urządzenie automatycznie posiada 
+kod ```ADVERT```, który po wywołaniu zwraca wszystkie dostępne kody danego urządzenia (które nie są prywatne).
+
+## [Założenia projektowe](https://github.com/user-attachments/files/26081247/SmartHome.docx)
